@@ -6,7 +6,7 @@ class Pet{
     }
 
     apresentar(){
-        return `Oi, eu sou o $(this.nome)!\nEspecie: $(this.especie)\nIdade: $(this.idade)`;
+        return `Oi, eu sou o ${this.nome}!\nEspecie: ${this.especie}\nIdade: ${this.idade}`;
     }
 }
 
